@@ -4,8 +4,8 @@ First-year ECE student at VIT Chennai. I like building hardware that senses and 
 ## Working on now
 | Project | Status | Repository |
 |---|---|---|
-| **Pothole detection and warning** (team): sensor unit | 🔧 Perfboard partly soldered, paused until I'm back on campus | [pothole-detection-sensor](https://github.com/KannuBhardwaj/pothole-detection-sensor) |
-| **Pothole detection and warning** (team): vest unit | 🧪 Power chain tested on breadboard | — |
+| **Pothole detection and warning** (team): sensor unit | 🔧 Perfboard partly soldered, paused until I'm back on campus | [pothole-detection/sensor](https://github.com/KannuBhardwaj/pothole-detection/tree/main/sensor) |
+| **Pothole detection and warning** (team): vest unit | 🧪 Power chain tested on breadboard | [pothole-detection/vest](https://github.com/KannuBhardwaj/pothole-detection/tree/main/vest) |
 | **Kitler**, a self-balancing robot | 📝 Planned | — |
 
 ## Built
