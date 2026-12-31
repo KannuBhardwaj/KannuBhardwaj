@@ -8,6 +8,6 @@ First-year ECE student at VIT Chennai. I like building hardware that senses and 
 | Kitler, a self-balancing robot | Planned |
 
 ## Built
-- **Smart Rehabilitation Glove** (team): I built the SOS alert
+- **Smart Rehabilitation Glove** (team): I built the SOS alert system, did a lot of the circuit work and much of the overall testing
 - **[TIDE](https://github.com/KannuBhardwaj/TIDE)**: water football game, hackathon winner (AI-assisted, team of two)
 - **Quantum tutorials** (team KGV, first place): I directed story and visuals. [Day 1](https://github.com/KannuBhardwaj/Random-Number-Generator) · [Day 2](https://github.com/claudekandarproshan-creator/quantum-communication-channel)
