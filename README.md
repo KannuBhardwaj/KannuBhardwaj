@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kandarp Bhardwaj
+First-year ECE student at VIT Chennai. I like building hardware that senses and warns.
 
-<!--
-**KannuBhardwaj/KannuBhardwaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Working on now
+| Project | Status |
+|---|---|
+| Pothole detection and warning (team) | Soldering the sensor unit |
+| Kitler, a self-balancing robot | Planned |
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Built
+- **Smart Rehabilitation Glove** (team): I built the SOS alert
+- **[TIDE](https://github.com/KannuBhardwaj/TIDE)**: water football game, hackathon winner (AI-assisted, team of two)
+- **Quantum tutorials** (team KGV, first place): I directed story and visuals. [Day 1](https://github.com/KannuBhardwaj/Random-Number-Generator) · [Day 2](https://github.com/claudekandarproshan-creator/quantum-communication-channel)
